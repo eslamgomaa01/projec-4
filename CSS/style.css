@@ -1,0 +1,221 @@
+/* ================= GENERAL ================= */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+    background-color: #ffffff;
+}
+
+
+/* ================= NAVBAR BUTTONS ================= */
+.navbar .Reg, .navbar .log {
+    transition: all 0.3s ease-in-out;
+    font-weight: 600;
+    padding: 8px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+/* زرار تسجيل الدخول (Outline) */
+.log {
+    color: #007bff;
+    border: 2px solid #007bff;
+    background-color: transparent;
+}
+
+.log:hover {
+    background-color: #007bff;
+    color: #ffffff;
+    box-shadow: 0 4px 8px rgba(0, 123, 255, 0.2);
+}
+
+/* زرار إنشاء حساب (Solid) */
+.Reg {
+    color: #ffffff;
+    background-color: #007bff;
+    border: 2px solid #007bff;
+}
+
+.Reg:hover {
+    background-color: #0056b3;
+    border-color: #0056b3;
+    color: #ffffff;
+    box-shadow: 0 4px 8px rgba(0, 86, 179, 0.2);
+}
+
+
+.headed img{
+    margin: -10px 0px 0px -40px;
+    width: 185px !important;
+    height: 85px !important;
+}
+
+/* ================= PRODUCTS ================= */
+.container {
+    width: 80%;
+}
+
+.card {
+    border-radius: 8px;
+    transition: 0.3s ease;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    height: 490px;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 5px rgb(0, 8, 255) !important;
+}
+
+.card img {
+    border-top-left-radius: 4px;
+    border-top-right-radius: 4px;
+    height: 300px;
+    object-fit: cover;
+}
+
+/* ================= BUTTONS ================= */
+.add-to-cart {
+    transition: 0.3s;
+}
+
+.add-to-cart:hover {
+    opacity: 0.85;
+}
+
+/* ================= FAVORITE ================= */
+.favorite {
+    color: #333;
+    transition: 0.3s;
+}
+
+.favorite.active {
+    color: red;
+}
+
+/* ================= CART SIDEBAR ================= */
+.cart-sidebar {
+    position: fixed;
+    top: 0;
+    right: -400px;
+    width: 350px;
+    height: 100%;
+    background-color: #fff;
+    box-shadow: -5px 0 15px rgba(0,0,0,0.2);
+    z-index: 9999;
+    transition: right 0.4s;
+    overflow-y: auto;
+}
+
+.cart-sidebar.active {
+    right: 0;
+}
+
+.cart-sidebar h5 {
+    font-weight: bold;
+}
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 0.5rem;
+}
+
+.cart-item img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* ================= CART BUTTONS ================= */
+.cart-item button {
+    margin: 0 2px;
+    padding: 2px 8px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media(max-width: 768px) {
+    .cart-sidebar {
+        width: 100%;
+    }
+}
+
+/* ================= FORMS ================= */
+.form-container {
+    max-width: 400px;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 30px 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.form-container h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-weight: bold;
+    color: #333;
+}
+
+.form-container input {
+    margin-bottom: 15px;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    width: 100%;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+.form-container input:focus {
+    border-color: #007bff;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0,123,255,0.5);
+}
+
+.form-container button {
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    background-color: #007bff;
+    color: #fff;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+.form-container button:hover {
+    background-color: #0056b3;
+    cursor: pointer;
+}
+
+/* Links */
+.form-container .form-footer {
+    margin-top: 15px;
+    text-align: center;
+}
+
+.form-container .form-footer a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.form-container .form-footer a:hover {
+    text-decoration: underline;
+}
+
+.heart {
+color: #000;
+font-size: 16px;
+margin-right: 10px;
+cursor: pointer;
+}

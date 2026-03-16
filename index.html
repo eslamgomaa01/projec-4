@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- CSS -->
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar navbar-expand-lg  navbar-dark">
+    <div class="container">
+        <a class="navbar-brand fw-bold  headed" href="#"><img src="image/Eslam-2.jpeg" alt=""></a>
+
+        <div class="ms-auto d-flex align-items-center gap-3">
+
+            <!-- قبل تسجيل الدخول -->
+            <a href="login.html" id="loginLink" class="btn btn  log">Login</a>
+            <a href="Register.html" id="registerLink" class="btn btn  Reg">Register</a>
+
+            <!-- بعد تسجيل الدخول -->
+            <span id="userInfo" class="text-black fw-bold d-none"></span>
+
+            <!-- Cart Icon -->
+            <div id="cartIcon" class="position-relative d-none" style="cursor:pointer;">
+             🛒
+                <span id="cartCount"
+                    class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                    0
+                </span>
+            </div>
+
+            <button id="logoutBtn" class="btn btn-danger d-none">Logout</button>
+
+        </div>
+    </div>
+</nav>
+
+<!-- ================= SEARCH + FILTER ================= -->
+<div class="container my-4">
+
+    <div class="row g-3">
+
+        <div class="col-md-6">
+            <input type="text" id="searchInput" id="productsContainer" class="form-control" placeholder="Search products...">
+        </div>
+
+        <div class="col-md-3" id="productsContainer">
+<select id="categoryFilter" class="form-select">
+    <option value="all">All Categories</option>
+    <option value="watches">Watches</option>
+    <option value="necklace">Necklace</option>
+    <option value="earrings">Earrings</option>
+    <option value="rings">Rings</option>
+    <option value="bracelet">Bracelet</option>
+</select>
+        </div>
+
+        <div class="col-md-3">
+            <select id="priceFilter" class="form-select">
+                <option value="all">All Prices</option>
+                <option value="low">Under 100</option>
+                <option value="mid">100 - 300</option>
+                <option value="high">Above 300</option>
+            </select>
+        </div>
+
+    </div>
+</div>
+
+
+
+<!-- 
+<div class="row mb-4">
+    <div class="col-md-6">
+        <input type="text" id="searchInput" class="form-control" placeholder="Search products...">
+    </div>
+    <div class="col-md-3">
+        <select id="categoryFilter" class="form-select">
+            <option value="all">All Categories</option>
+            <option value="electronics">Electronics</option>
+            <option value="fashion">Fashion</option>
+        </select>
+    </div>
+</div> -->
+<!-- ================= PRODUCTS ================= -->
+
+
+
+
+
+
+
+<div class="container" id="productsContainer">
+    <div class="row g-4">
+
+        <!-- ======= Product 1 ======= -->
+        <div class="col-md-4">
+            <div class="card shadow-sm">
+                <img src="https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0" class="card-img-top" alt="Product 1">
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Golden Watch</h5>
+                    <p class="card-text">price: $400</p>
+                    <p>Category: Watches</p>
+                    <div class="mt-auto d-flex justify-content-between align-items-center">
+                        <button class="btn btn-primary add-to-cart">Add to Cart</button>
+                          <i class="fa-solid fa-heart heart  favorite"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ======= Product 2 ======= -->
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+                <img src="https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Product 2">
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Silver necklace</h5>
+                    <p class="card-text">price: $180</p>
+                    <p>Category: Necklace</p>
+                    <div class="mt-auto d-flex justify-content-between align-items-center">
+                        <button class="btn btn-primary add-to-cart">Add to Cart</button>
+                        <i class="fa-solid fa-heart heart  favorite"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ======= Product 3 ======= -->
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+                <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Product 3">
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Golden Earrings</h5>
+                    <p class="card-text">price: $200</p>
+                    <p>Category: Earrings</p>
+                    <div class="mt-auto d-flex justify-content-between align-items-center">
+                        <button class="btn btn-primary add-to-cart">Add to Cart</button>
+                        <i class="fa-solid fa-heart heart  favorite"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ======= Product 4 ======= -->
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+                <img src="https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0" class="card-img-top" alt="Product 4">
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Black Watch</h5>
+                    <p class="card-text">price: $350</p>
+                    <p>Category: Watches</p>
+                    <div class="mt-auto d-flex justify-content-between align-items-center">
+                        <button class="btn btn-primary add-to-cart">Add to Cart</button>
+                        <i class="fa-solid fa-heart heart  favorite"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ======= Product 5 ======= -->
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+                <img src="https://images.unsplash.com/photo-1508057198894-247b23fe5ade?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Product 5">
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Silver Set Rings</h5>
+                    <p class="card-text">price: $100</p>
+                    <p>Category: Rings</p>
+                    <div class="mt-auto d-flex justify-content-between align-items-center">
+                        <button class="btn btn-primary add-to-cart">Add to Cart</button>
+                        <i class="fa-solid fa-heart heart  favorite"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ======= Product 6 ======= -->
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Product 6">
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Silver Necklace</h5>
+                    <p class="card-text">price: $500</p>
+                    <p>Category: Necklace</p>
+                    <div class="mt-auto d-flex justify-content-between align-items-center">
+                        <button class="btn btn-primary add-to-cart">Add to Cart</button>
+                        <i class="fa-solid fa-heart heart  favorite"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ======= Product 7 ======= -->
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+                <img src="https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Product 7">
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Black bracelet</h5>
+                    <p class="card-text">price: $80</p>
+                    <p>Category: Bracelet</p>
+                    <div class="mt-auto d-flex justify-content-between align-items-center">
+                        <button class="btn btn-primary add-to-cart">Add to Cart</button>
+                        <i class="fa-solid fa-heart heart  favorite"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ======= Product 8 ======= -->
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+                <img src="https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0" class="card-img-top" alt="Product 8">
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Silver Necklace</h5>
+                    <p class="card-text">price: $130</p>
+                    <p>Category: Necklace</p>
+                    <div class="mt-auto d-flex justify-content-between align-items-center">
+                        <button class="btn btn-primary add-to-cart">Add to Cart</button>
+                        <i class="fa-solid fa-heart heart  favorite"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ======= Product 9 ======= -->
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+                <img src="https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0" class="card-img-top" alt="Product 9">
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Golden Set bracelet</h5>
+                    <p class="card-text">price: $240</p>
+                    <p>Category: Bracelet</p>
+                    <div class="mt-auto d-flex justify-content-between align-items-center">
+                        <button class="btn btn-primary add-to-cart">Add to Cart</button>
+                        <i class="fa-solid fa-heart heart  favorite"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- ================= CART SIDEBAR ================= -->
+<div id="cartSidebar" class="cart-sidebar">
+
+    <div class="p-3 border-bottom d-flex justify-content-between">
+        <h5>Shopping Cart</h5>
+        <span id="closeCart" style="cursor:pointer;">✖</span>
+    </div>
+
+    <div id="cartItems" class="p-3">
+        <!-- عناصر الكارت هتتحقن هنا -->
+    </div>
+
+    <div class="p-3 border-top">
+        <h6>Total: <span id="totalPrice">$0</span></h6>
+
+        <a href="products.html" class="btn btn-dark w-100 mt-2">
+            View All Products
+        </a>
+    </div>
+
+</div>
+
+<!-- ================= JS ================= -->
+<script src="js/script.js"></script>
+
+</body>
+</html>
